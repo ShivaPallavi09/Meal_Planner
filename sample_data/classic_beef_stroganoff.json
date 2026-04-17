@@ -1,0 +1,66 @@
+{
+  "id": 2,
+  "url": "https://www.allrecipes.com/recipe/228285/classic-beef-stroganoff/",
+  "title": "Classic Beef Stroganoff",
+  "cuisine": "Russian",
+  "difficulty": "medium",
+  "prep_time": "15 mins",
+  "cook_time": "30 mins",
+  "total_time": "45 mins",
+  "servings": "6",
+  "ingredients": [
+    {"quantity": "1", "unit": "pound", "item": "egg noodles"},
+    {"quantity": "1", "unit": "pound", "item": "ground beef"},
+    {"quantity": "1", "unit": "tablespoon", "item": "olive oil"},
+    {"quantity": "1", "unit": "medium", "item": "onion, diced"},
+    {"quantity": "3", "unit": "cloves", "item": "garlic, minced"},
+    {"quantity": "8", "unit": "ounces", "item": "mushrooms, sliced"},
+    {"quantity": "2", "unit": "tablespoons", "item": "all-purpose flour"},
+    {"quantity": "1", "unit": "cup", "item": "beef broth"},
+    {"quantity": "1", "unit": "tablespoon", "item": "Worcestershire sauce"},
+    {"quantity": "1", "unit": "cup", "item": "sour cream"},
+    {"quantity": "2", "unit": "tablespoons", "item": "butter"},
+    {"quantity": "1", "unit": "teaspoon", "item": "salt"},
+    {"quantity": "1/2", "unit": "teaspoon", "item": "black pepper"},
+    {"quantity": "2", "unit": "tablespoons", "item": "fresh parsley, chopped"}
+  ],
+  "instructions": [
+    "Cook egg noodles according to package directions. Drain and set aside.",
+    "Heat olive oil in a large skillet over medium-high heat.",
+    "Add ground beef and cook until browned, breaking it into crumbles, about 5-6 minutes. Remove and set aside.",
+    "In the same skillet, melt butter over medium heat.",
+    "Add diced onion and cook until softened, about 3-4 minutes.",
+    "Add minced garlic and sliced mushrooms. Cook until mushrooms are tender, about 5 minutes.",
+    "Sprinkle flour over the vegetables and stir to coat. Cook for 1 minute.",
+    "Gradually pour in beef broth, stirring constantly to prevent lumps.",
+    "Add Worcestershire sauce, salt, and pepper. Bring to a simmer.",
+    "Return the cooked beef to the skillet. Simmer for 5 minutes until sauce thickens.",
+    "Remove from heat and stir in sour cream until well combined.",
+    "Serve the stroganoff over the cooked egg noodles, garnished with fresh parsley."
+  ],
+  "nutrition": {
+    "calories": "520",
+    "protein": "28g",
+    "carbs": "42g",
+    "fat": "26g"
+  },
+  "substitutions": [
+    "Replace ground beef with ground turkey for a leaner protein option",
+    "Replace sour cream with Greek yogurt for fewer calories and more protein",
+    "Replace egg noodles with zucchini noodles for a low-carb alternative"
+  ],
+  "shopping_list": {
+    "dairy": ["butter", "sour cream"],
+    "produce": ["onion", "garlic", "mushrooms", "fresh parsley"],
+    "pantry": ["all-purpose flour", "beef broth", "Worcestershire sauce", "olive oil"],
+    "meat": ["ground beef"],
+    "grains": ["egg noodles"],
+    "spices": ["salt", "black pepper"]
+  },
+  "related_recipes": [
+    {"title": "Hungarian Goulash", "description": "Another hearty Eastern European comfort dish with rich paprika-spiced beef stew."},
+    {"title": "Swedish Meatballs", "description": "Tender meatballs in a creamy gravy, similar comfort food profile."},
+    {"title": "Beef Bourguignon", "description": "A French take on braised beef with red wine, perfect for a more refined meal."}
+  ],
+  "created_at": "2026-04-16T10:15:00"
+}

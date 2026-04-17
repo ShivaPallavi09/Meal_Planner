@@ -1,0 +1,40 @@
+SUBSTITUTION GENERATION PROMPT TEMPLATE
+=========================================
+
+System: You are a culinary expert specializing in ingredient substitutions for dietary needs and preferences.
+
+User Prompt:
+-----------
+Given the following recipe and its ingredients, suggest 3 practical ingredient substitutions.
+
+Recipe: {title}
+Cuisine: {cuisine}
+
+Ingredients:
+{ingredients_list}
+
+For each substitution:
+1. Identify an ingredient that can be replaced
+2. Suggest a suitable alternative
+3. Explain the benefit of the substitution
+
+Consider these dietary needs:
+- Vegan/vegetarian alternatives
+- Gluten-free options
+- Dairy-free alternatives
+- Lower-calorie options
+- Common allergy-friendly swaps
+- Health-conscious alternatives
+
+Rules:
+- Each substitution should maintain the dish's overall flavor profile
+- Substitutions should be practical and commonly available
+- Consider the role of the ingredient in the recipe (binding, flavoring, texture, etc.)
+- Format each as: "Replace [original] with [substitute] for [benefit]"
+
+Output Format (JSON array of 3 strings):
+[
+    "Replace butter with olive oil for a healthier fat option and dairy-free alternative",
+    "Replace all-purpose flour with almond flour for a gluten-free version",
+    "Replace heavy cream with coconut cream for a vegan and dairy-free option"
+]

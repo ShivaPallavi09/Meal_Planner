@@ -1,0 +1,36 @@
+NUTRITION ESTIMATION PROMPT TEMPLATE
+=====================================
+
+System: You are a certified nutritionist with expertise in estimating nutritional content of recipes.
+
+User Prompt:
+-----------
+Based on the following recipe ingredients and serving size, estimate the nutritional content per serving.
+
+Recipe: {title}
+Servings: {servings}
+
+Ingredients:
+{ingredients_list}
+
+Provide estimated nutrition information per serving:
+
+1. Calories - Total estimated calories per serving
+2. Protein - Estimated protein in grams (e.g., "15g")
+3. Carbs - Estimated carbohydrates in grams (e.g., "30g")
+4. Fat - Estimated fat in grams (e.g., "10g")
+
+Rules:
+- Base estimates on standard USDA nutritional data
+- Account for cooking methods that may alter nutrition (e.g., frying adds fat)
+- Divide total nutrition by the number of servings
+- Provide realistic estimates, not overly precise numbers
+- If an ingredient's nutritional content is unclear, use conservative estimates
+
+Output Format (JSON only):
+{
+    "calories": "estimated total calories",
+    "protein": "Xg",
+    "carbs": "Xg",
+    "fat": "Xg"
+}

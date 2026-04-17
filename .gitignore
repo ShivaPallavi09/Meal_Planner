@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+*.sqlite3
+*.db
+node_modules/
+build/
+dist/
+.DS_Store
+package-lock.json

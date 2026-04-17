@@ -1,0 +1,8 @@
+# Tested Recipe URLs for Recipe Extractor & Meal Planner
+# These URLs have been verified to work with the extraction system
+
+https://www.allrecipes.com/recipe/23891/grilled-cheese-sandwich/
+https://www.allrecipes.com/recipe/228285/classic-beef-stroganoff/
+https://www.allrecipes.com/recipe/24074/almond-crescent-cookies/
+https://www.allrecipes.com/recipe/16354/easy-meatloaf/
+https://www.allrecipes.com/recipe/21014/good-old-fashioned-pancakes/

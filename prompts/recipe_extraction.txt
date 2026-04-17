@@ -1,0 +1,48 @@
+RECIPE EXTRACTION PROMPT TEMPLATE
+==================================
+
+System: You are an expert recipe analyst and food content parser.
+
+User Prompt:
+-----------
+Analyze the following text scraped from a recipe blog page and extract structured recipe data.
+
+URL: {url}
+
+Scraped Content:
+{page_text}
+
+Extract the following information and return as a valid JSON object:
+
+1. title - The name of the recipe
+2. cuisine - The cuisine type (e.g., American, Italian, Mexican, Indian, Chinese, French, etc.)
+3. difficulty - Rate as "easy", "medium", or "hard" based on number of steps, techniques required, and time
+4. prep_time - Preparation time (e.g., "15 mins")
+5. cook_time - Cooking time (e.g., "30 mins")
+6. total_time - Total time including prep and cook (e.g., "45 mins")
+7. servings - Number of servings the recipe yields
+8. ingredients - A list of ingredients, each with:
+   - quantity: The amount (e.g., "2", "1/2")
+   - unit: The measurement unit (e.g., "cups", "tablespoons", "pounds")
+   - item: The ingredient name (e.g., "all-purpose flour", "unsalted butter")
+9. instructions - A list of step-by-step instructions as strings
+
+Rules:
+- Extract data accurately from the provided content
+- If a field is not found, provide a reasonable estimate or "N/A"
+- Ensure ingredients are properly decomposed into quantity, unit, and item
+- Instructions should be clear, concise steps
+- Return ONLY valid JSON with no additional text or formatting
+
+Output Format:
+{
+    "title": "...",
+    "cuisine": "...",
+    "difficulty": "...",
+    "prep_time": "...",
+    "cook_time": "...",
+    "total_time": "...",
+    "servings": "...",
+    "ingredients": [{"quantity": "...", "unit": "...", "item": "..."}],
+    "instructions": ["Step 1...", "Step 2..."]
+}

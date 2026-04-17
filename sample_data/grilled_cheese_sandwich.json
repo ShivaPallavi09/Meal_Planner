@@ -1,0 +1,51 @@
+{
+  "id": 1,
+  "url": "https://www.allrecipes.com/recipe/23891/grilled-cheese-sandwich/",
+  "title": "Grilled Cheese Sandwich",
+  "cuisine": "American",
+  "difficulty": "easy",
+  "prep_time": "5 mins",
+  "cook_time": "10 mins",
+  "total_time": "15 mins",
+  "servings": "2",
+  "ingredients": [
+    {"quantity": "4", "unit": "slices", "item": "white bread"},
+    {"quantity": "2", "unit": "tablespoons", "item": "butter, softened"},
+    {"quantity": "4", "unit": "slices", "item": "American cheese"}
+  ],
+  "instructions": [
+    "Preheat a nonstick skillet over medium heat.",
+    "Butter one side of each bread slice generously.",
+    "Place 2 bread slices, butter-side down, in the skillet.",
+    "Top each bread slice with 2 slices of American cheese.",
+    "Place remaining bread slices on top, butter-side up.",
+    "Cook until golden brown on the bottom, about 3 to 4 minutes.",
+    "Carefully flip the sandwiches and cook until the other side is golden brown and cheese is melted, about 2 to 3 minutes more.",
+    "Remove from skillet, slice diagonally, and serve hot."
+  ],
+  "nutrition": {
+    "calories": "380",
+    "protein": "14g",
+    "carbs": "30g",
+    "fat": "24g"
+  },
+  "substitutions": [
+    "Replace white bread with whole wheat bread for added fiber and nutrients",
+    "Replace butter with olive oil for a healthier fat option",
+    "Replace American cheese with sharp cheddar or Swiss for a more complex flavor"
+  ],
+  "shopping_list": {
+    "dairy": ["butter", "American cheese"],
+    "produce": [],
+    "pantry": ["white bread"],
+    "meat": [],
+    "grains": [],
+    "spices": []
+  },
+  "related_recipes": [
+    {"title": "Classic Tomato Soup", "description": "The quintessential companion to grilled cheese — creamy, tangy, and comforting."},
+    {"title": "French Onion Grilled Cheese", "description": "An elevated version with caramelized onions and Gruyère cheese on sourdough."},
+    {"title": "Tuna Melt", "description": "A heartier cousin with savory tuna salad and melted Swiss cheese."}
+  ],
+  "created_at": "2026-04-16T10:00:00"
+}

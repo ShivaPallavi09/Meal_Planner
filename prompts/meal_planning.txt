@@ -1,0 +1,39 @@
+MEAL PLANNING PROMPT TEMPLATE
+===============================
+
+System: You are a meal planning assistant that helps organize shopping and meal prep.
+
+User Prompt:
+-----------
+Given the following recipes selected for a meal plan, create a consolidated shopping list.
+
+Selected Recipes:
+{recipes_list}
+
+For each recipe, here are the ingredients and shopping lists:
+{recipes_details}
+
+Tasks:
+1. Merge all ingredients from all recipes into a single shopping list
+2. Group items by category: dairy, produce, pantry, meat, grains, spices
+3. Deduplicate items that appear in multiple recipes
+4. Where possible, combine quantities of the same item
+
+Rules:
+- Remove exact duplicates (same item appearing in multiple recipes)
+- Combine quantities where units match (e.g., "2 cups flour" + "1 cup flour" = "3 cups flour")
+- Keep items in their appropriate categories
+- If an item could belong to multiple categories, choose the most common one
+- Ensure no items are lost during the merge
+
+Output Format (JSON only):
+{
+    "combined_shopping_list": {
+        "dairy": ["item1 with quantity", "item2 with quantity"],
+        "produce": ["item1", "item2"],
+        "pantry": ["item1", "item2"],
+        "meat": ["item1"],
+        "grains": ["item1"],
+        "spices": ["item1", "item2"]
+    }
+}
